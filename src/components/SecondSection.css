@@ -1,0 +1,285 @@
+.second-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: #f0efe9;
+  overflow: hidden;
+}
+
+.section-label {
+  position: absolute;
+  top: 40px;
+  left: 48px;
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #999;
+  font-weight: 500;
+  z-index: 200;
+}
+
+.windows-desktop {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 700px;
+}
+
+/* Bounding box of the overlapping window cluster, centered in the desktop area */
+.windows-cluster {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1100px;
+  height: 820px;
+  transform: translate(-50%, -50%);
+}
+
+/* Animate wrapper */
+.desktop-window {
+  will-change: opacity, transform;
+}
+
+/* Mac Window */
+.mac-window {
+  width: 300px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.win-bar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 14px;
+  background: #f6f6f6;
+  border-bottom: 1px solid #e8e8e8;
+  user-select: none;
+}
+
+.tl {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.tl.red {
+  background: #ff5f57;
+}
+
+.tl.yellow {
+  background: #febc2e;
+}
+
+.tl.green {
+  background: #28c840;
+}
+
+.win-title {
+  font-size: 11px;
+  font-weight: 500;
+  color: #888;
+  margin-left: 6px;
+  letter-spacing: 0.03em;
+}
+
+.win-content {
+  padding: 18px;
+}
+
+/* Profile Window — bigger, image-led */
+.mac-window-profile {
+  width: 380px;
+}
+
+.win-profile-photo {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-photo {
+  width: calc(100% + 36px);
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  margin: -18px -18px 0;
+}
+
+.profile-placeholder {
+  width: calc(100% + 36px);
+  height: 280px;
+  margin: -18px -18px 0;
+  background: linear-gradient(135deg, #1a1a1a, #444);
+  color: #fff;
+  font-size: 36px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-caption {
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-caption h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+  color: #1a1a1a;
+}
+
+.role-tag {
+  font-size: 11.5px;
+  color: #888;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* List Windows */
+.win-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.list-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.list-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.list-item.cert {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.cert-badge {
+  width: 20px;
+  height: 20px;
+  background: #1a1a1a;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.list-main {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.list-sub {
+  font-size: 11.5px;
+  color: #666;
+}
+
+.list-meta {
+  font-size: 10.5px;
+  color: #aaa;
+  font-weight: 500;
+}
+
+.list-desc {
+  font-size: 11px;
+  color: #888;
+  line-height: 1.5;
+  margin-top: 2px;
+}
+
+/* Skills Window */
+.win-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.skill-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.skill-label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #333;
+}
+
+.skill-value {
+  font-size: 10.5px;
+  color: #999;
+  font-weight: 500;
+}
+
+.skill-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 4px;
+  background: #eeeeec;
+  overflow: hidden;
+}
+
+.skill-fill {
+  width: 0%;
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #1a1a1a, #555);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .windows-desktop {
+    height: auto;
+    min-height: unset;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 80px 20px 60px;
+  }
+
+  .windows-cluster {
+    display: contents;
+  }
+
+  .desktop-window {
+    position: relative !important;
+    left: unset !important;
+    top: unset !important;
+    transform: none !important;
+  }
+
+  .mac-window {
+    width: 100%;
+    transform: none !important;
+  }
+
+  .second-section {
+    overflow: visible;
+  }
+}

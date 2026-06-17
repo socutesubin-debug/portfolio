@@ -1,0 +1,38 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI",
+    Arial, sans-serif;
+  background: #f7f7f5;
+  color: #1a1a1a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Hero → Second transition: pull Second up so it overlaps the bottom of Hero as it rises in */
+.second-section {
+  position: relative;
+  z-index: 10;
+  margin-top: -140px;
+}
+
+/* One scroll gesture carries the page fully from Hero into Second.
+   Contact is intentionally not a snap point — it can be taller than one screen. */
+.hero-section,
+.second-section {
+  scroll-snap-align: start;
+}
