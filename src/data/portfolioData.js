@@ -56,7 +56,7 @@ export const projects = [
 ];
 
 export const profile = {
-  name: "Kim Subin",
+  name: "Park Subin",
   role: "Visual / UXUI Designer",
   location: "Seoul, Korea",
   bio: "Designing experiences at the intersection of aesthetics and function. Specializing in brand identity, digital products, and interactive interfaces.",

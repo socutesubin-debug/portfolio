@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, useCallback } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { profile, education, licenses, activities, skills } from "../data/portfolioData";
+import profileImg from "../assets/img/second/profile.png";
 import "./SecondSection.css";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -120,7 +121,7 @@ function ProfilePhoto() {
   return (
     <img
       className="profile-photo"
-      src="/assets/profile.png"
+      src={profileImg}
       alt={profile.name}
       onError={() => setFailed(true)}
     />

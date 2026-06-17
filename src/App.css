@@ -23,11 +23,9 @@ main {
   overflow-x: hidden;
 }
 
-/* Hero → Second transition: pull Second up so it overlaps the bottom of Hero as it rises in */
 .second-section {
   position: relative;
   z-index: 10;
-  margin-top: -140px;
 }
 
 /* One scroll gesture carries the page fully from Hero into Second.

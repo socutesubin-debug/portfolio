@@ -101,7 +101,7 @@ export default function HeroSection() {
     <section className="hero-section" ref={sectionRef}>
       <div className="hero-header">
         <span className="hero-label">Portfolio — 2024</span>
-        <span className="hero-name">Kim Subin</span>
+        <span className="hero-name">Park Subin</span>
       </div>
 
       <div className="hero-stage">
